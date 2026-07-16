@@ -3,6 +3,7 @@ export interface Accommodation {
   name: string;
   slug: string;
   headline: string;
+  tagline?: string;
   shortDescription: string;
   longDescription: string[];
   locationName: string;
@@ -34,16 +35,22 @@ export interface Room {
   hasBalcony: boolean;
   hasWifi: boolean;
   description: string;
+  beds?: { type: string; count: number }[];
+  capacity?: number;
+  features?: string[];
 }
+
+export type AmenityCategory = 'interier' | 'kuchyna' | 'kupelna' | 'exterier' | 'deti' | 'sluzby' | string;
 
 export interface Amenity {
   id: string;
   name: string;
-  category: 'interier' | 'kuchyna' | 'kupelna' | 'exterier' | 'deti' | 'sluzby';
+  category: AmenityCategory;
   categoryLabel: string;
   icon?: string;
   description?: string;
   isHighlighted: boolean;
+  isHighlight?: boolean;
 }
 
 export interface PriceSeason {
@@ -56,7 +63,10 @@ export interface PriceSeason {
   minimumNights: number;
   includedText: string[];
   note?: string;
+  notes?: string;
 }
+
+export type GalleryCategory = 'exterier' | 'interier' | 'spalne' | 'kuchyna' | 'kupelne' | 'terasa' | 'deti' | 'okolie' | 'leto' | 'zima' | string;
 
 export interface GalleryImage {
   id: number | string;
@@ -64,28 +74,45 @@ export interface GalleryImage {
   url: string;
   title: string;
   altText: string;
-  category: 'exterier' | 'interier' | 'spalne' | 'kuchyna' | 'kupelne' | 'terasa' | 'deti' | 'okolie' | 'leto' | 'zima';
+  alt?: string;
+  type?: string;
+  category: GalleryCategory;
   categoryLabel: string;
   isHero: boolean;
   sortOrder: number;
   span?: string;
 }
 
+export type NearbyCategory = 'turistika' | 'cyklotrasy' | 'deti' | 'pes' | 'lyzovanie' | 'kupanie' | 'jedlo' | 'sluzby' | 'dazd' | 'zima' | 'leto' | 'attraction' | 'service' | string;
+
 export interface NearbyPlace {
   id: string;
   name: string;
-  category: 'turistika' | 'cyklotrasy' | 'deti' | 'pes' | 'lyzovanie' | 'kupanie' | 'jedlo' | 'sluzby' | 'dazd' | 'zima' | 'leto';
+  category: NearbyCategory;
   categoryLabel: string;
   description: string;
   distanceText: string;
+  distanceKm?: number;
+  driveMinutes?: number;
   travelTimeText: string;
   suitableFor: string[];
   gpsLat?: number;
   gpsLng?: number;
   mapUrl: string;
+  url?: string;
   imageUrl?: string;
-  season: 'celorocne' | 'leto' | 'zima';
-  difficulty?: 'lahka' | 'stredna' | 'narocna';
+  season: 'celorocne' | 'leto' | 'zima' | string;
+  difficulty?: 'lahka' | 'stredna' | 'narocna' | string;
+  highlights?: string[];
+}
+
+export type FAQCategory = 'booking' | 'stay' | 'facilities' | 'surroundings' | string;
+
+export interface FAQItem {
+  id: string;
+  question: string;
+  answer: string;
+  category: FAQCategory;
 }
 
 export interface BlogPost {
@@ -93,14 +120,18 @@ export interface BlogPost {
   title: string;
   slug: string;
   excerpt: string;
+  summary?: string;
   content: string[];
   category: string;
   heroImage: string;
+  coverImage?: string;
   altText: string;
   seoTitle: string;
   seoDescription: string;
   publishedAt: string;
   updatedAt: string;
+  readingTimeMinutes?: number;
+  author?: string;
   status: 'draft' | 'published' | 'hidden';
 }
 

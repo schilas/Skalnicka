@@ -94,3 +94,12 @@ export const blogPostsData: BlogPost[] = [
     status: 'published',
   },
 ];
+
+export const blogArticlesData = blogPostsData.map((post) => ({
+  ...post,
+  coverImage: post.heroImage,
+  summary: post.excerpt,
+  readingTimeMinutes: Math.ceil(post.content.join(' ').length / 800) || 4,
+  author: 'Tím Chaty Skalnička',
+}));
+
