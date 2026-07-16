@@ -80,7 +80,7 @@ export default function AboutChataPage() {
             <div className="lg:col-span-5 space-y-6">
               <div className="rounded-3xl overflow-hidden shadow-xl border border-border bg-card">
                 <img
-                  src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=800&auto=format&fit=crop"
+                  src="/gallery/exterior/2026-07-16_22h14_38.png"
                   alt="Chata Skalnička exteriér a okolitá príroda"
                   className="w-full h-80 object-cover"
                 />

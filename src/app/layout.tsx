@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     siteName: "Chata Skalnička",
     images: [
       {
-        url: "https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=1200&auto=format&fit=crop",
+        url: "/gallery/exterior/2026-07-16_22h14_38.png",
         width: 1200,
         height: 630,
         alt: "Chata Skalnička - Útulná drevená chata na Orave",
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     title: "Chata Skalnička – Drevená chata na Orave pri Nižnej pre 9 osôb",
     description:
       "Útulné ubytovanie v drevenej chate s krbom pre 9 osôb v Studenej doline pri obci Nižná na Orave.",
-    images: ["https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=1200&auto=format&fit=crop"],
+    images: ["/gallery/exterior/2026-07-16_22h14_38.png"],
   },
   alternates: {
     canonical: "/",

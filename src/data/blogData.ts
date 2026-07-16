@@ -16,7 +16,7 @@ export const blogPostsData: BlogPost[] = [
       'Pred nedeľným odchodom si doprajte pokojné raňajky s výhľadom na zeleň. Cestou domov určite nevynechajte návštevu majestátneho Oravského hradu v Oravskom Podzámku, ktorý je od chaty vzdialený len 20 minút jazdy autom.'
     ],
     category: 'Víkendové itineráre',
-    heroImage: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1000',
+    heroImage: '/gallery/exterior/2026-07-16_22h14_38.png',
     altText: 'Drevená chata v prírode s terasou a večerným osvetlením',
     seoTitle: 'Víkend na Orave: ako si naplánovať pobyt v Chate Skalnička',
     seoDescription: 'Inšpirujte sa 3-dňovým plánom na predĺžený víkend v Chate Skalnička pri Nižnej. Turistika v Roháčoch, krb, altánok s grilom a rodinná pohoda.',
@@ -39,7 +39,7 @@ export const blogPostsData: BlogPost[] = [
       'Po celom dni na svahu ocenia rodiny aj skupiny dve samostatné kúpeľne so sprchovým kútom a vaňou, takže nevznikajú žiadne večerné rady. A čo môže byť lepšie ako šálka horúceho čaju alebo vareného vína pri praskajúcom krbe v kruhu najbližších?'
     ],
     category: 'Sezónne pobyty',
-    heroImage: 'https://cdn.megau.eu/skalnicka/11181216503_f3e9c5c2.webp',
+    heroImage: '/gallery/interior/2026-07-16_22h14_07.png',
     altText: 'Chata Skalnička obklopená snehom a zimnými ihličnatými lesmi na Orave',
     seoTitle: 'Zimný pobyt na chate s krbom v Studenej doline | Chata Skalnička',
     seoDescription: 'Užite si zimnú dovolenku v teple drevenej Chaty Skalnička na Orave. Krb, podlahové kúrenie, 3 spálne a lyžovanie v Roháčoch a Nižnej.',
@@ -62,7 +62,7 @@ export const blogPostsData: BlogPost[] = [
       'Odporúčame vziať so sebou vlastný pelech alebo deku, na ktorú je psík zvyknutý, obľúbené misky na vodu a krmivo a uterák na labky po prechádzkach v lesnom teréne. Prosíme hostí, aby rešpektovali pravidlo, že zvieratká nepatria do postelí v spálňach a na sedacie súpravy.'
     ],
     category: 'Pobyt so psom',
-    heroImage: 'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=1000',
+    heroImage: '/gallery/surroundings/2026-07-16_22h16_23.png',
     altText: 'Pes bežiaci po lúke v prírodnom prostredí Oravy',
     seoTitle: 'Chata so psom na Orave: podmienky a tipy na pobyt | Chata Skalnička',
     seoDescription: 'Plánujete dovolenku so psom na Orave? Chata Skalnička pri Nižnej ponúka pobyt so psom za férový poplatok 15 €, veľký pozemok 1500 m² a krásne prechádzky.',
@@ -82,10 +82,10 @@ export const blogPostsData: BlogPost[] = [
       '### Keď prší: Oravský hrad a termálne kúpaliská',
       'Počasie na horách vie byť premenlivé, no na Orave sa nudy báť nemusíte. Počas zamračeného dňa odporúčame návštevu Oravského hradu (18 km), kde vás čaká pútavý výklad a tajomné hradné komnaty. Pre celodennú vodnú zábavu za každého počasia sú ideálne termálne bazény Meander Thermal & Ski Resort v Oraviciach (22 km).',
       '### Detské ihrisko priamo na záhrade',
-      'A keď sa vám nikam nechce cestovať? Záhrada Chaty Skalnička je samostatným detským svetom. Hojdačky, šmýkačka, preliezky a rozľahlý trávnik dajú rodičom priestor na oddych pri káve na terase, zatiaль čo sa deti hrajú na čerstvom horskom vzduchu.'
+      'A keď sa vám nikam nechce cestovať? Záhrada Chaty Skalnička je samostatným detským svetom. Hojdačky, šmýkačka, preliezky a rozľahlý trávnik dajú rodičom priestor na oddych pri káve na terase, zatiaľ čo sa deti hrajú na čerstvom horskom vzduchu.'
     ],
     category: 'Rodinný pobyt',
-    heroImage: 'https://images.unsplash.com/photo-1510312305653-8ed496efae75?auto=format&fit=crop&q=80&w=1000',
+    heroImage: '/gallery/exterior/2026-07-16_22h14_56.png',
     altText: 'Rodina s deťmi na prechádzke v slnečnej horskej prírode',
     seoTitle: 'Tipy na rodinné výlety v okolí Nižnej a na Orave | Chata Skalnička',
     seoDescription: 'Objavte najlepšie rodinné aktivity na Orave v okolí Chaty Skalnička. Cyklotrasa, Oravský hrad, termálne kúpaliská a detské ihrisko na záhrade.',

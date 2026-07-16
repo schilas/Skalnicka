@@ -22,8 +22,8 @@ export const HomeHero: React.FC<HomeHeroProps> = ({ onOpenInquiry }) => {
       secondaryButtonText="Pozrieť cenník a vybavenie"
       secondaryButtonLink="#cennik"
       onButtonClick={onOpenInquiry}
-      imageUrl1="https://images.unsplash.com/photo-1518780664697-55e3ad937233?q=80&w=1200&auto=format&fit=crop"
-      imageUrl2="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=1200&auto=format&fit=crop"
+      imageUrl1="/gallery/exterior/2026-07-16_22h14_38.png"
+      imageUrl2="/gallery/interior/2026-07-16_22h14_07.png"
       ratingBadge={{
         score: accommodationData.ratingValue,
         label: `Fantastické ubytovanie podľa ${accommodationData.ratingCount} overených recenzií`,
