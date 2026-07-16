@@ -7,7 +7,12 @@ import { ChevronDown, HelpCircle, MessageSquare } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
-export const FAQAccordion: React.FC = () => {
+export interface FAQAccordionProps {
+  items?: any[];
+  title?: string;
+}
+
+export const FAQAccordion: React.FC<FAQAccordionProps> = ({ items: propItems, title = "Často kladené otázky (FAQ)" }) => {
   const [activeCategory, setActiveCategory] = useState<FAQCategory | "all">("all");
   const [openIds, setOpenIds] = useState<string[]>(["faq-1"]); // Open first question by default
 
@@ -19,9 +24,10 @@ export const FAQAccordion: React.FC = () => {
     { label: "Prístup a okolie", value: "surroundings" },
   ];
 
+  const sourceFaqs = propItems || faqData;
   const filteredFaqs = activeCategory === "all"
-    ? faqData
-    : faqData.filter((item) => item.category === activeCategory);
+    ? sourceFaqs
+    : sourceFaqs.filter((item) => item.category === activeCategory);
 
   const toggleAccordion = (id: string) => {
     setOpenIds((prev) =>
@@ -37,7 +43,7 @@ export const FAQAccordion: React.FC = () => {
             Dôležité informácie
           </Badge>
           <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight text-foreground">
-            Často kladené otázky (FAQ)
+            {title}
           </h2>
           <p className="mt-3 text-base md:text-lg text-muted-foreground max-w-2xl mx-auto">
             Všetko, čo potrebujete vedieť pred príchodom na Chatu Skalnička – od kapacity až po vykurovanie a parkovanie.

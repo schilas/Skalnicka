@@ -10,6 +10,9 @@ export interface Accommodation {
   address: string;
   gpsLat: number;
   gpsLng: number;
+  phone?: string;
+  email?: string;
+  coordinates?: { lat: number; lng: number };
   maxGuests: number;
   fixedBeds: number;
   extraBeds: number;

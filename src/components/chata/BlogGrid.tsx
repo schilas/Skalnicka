@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { blogArticlesData } from "@/data/blogData";
+import { BlogPost } from "@/types/chata";
 import { Calendar, Clock, ArrowRight, Sparkles } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -10,10 +11,12 @@ import { Button } from "@/components/ui/button";
 export interface BlogGridProps {
   onOpenInquiry?: () => void;
   limit?: number;
+  articles?: BlogPost[] | any[];
 }
 
-export const BlogGrid: React.FC<BlogGridProps> = ({ onOpenInquiry, limit }) => {
-  const articles = limit ? blogArticlesData.slice(0, limit) : blogArticlesData;
+export const BlogGrid: React.FC<BlogGridProps> = ({ onOpenInquiry, limit, articles: propArticles }) => {
+  const sourceArticles = propArticles || blogArticlesData;
+  const articles = limit ? sourceArticles.slice(0, limit) : sourceArticles;
 
   return (
     <section className="w-full py-16 bg-muted/20 border-t border-border/50" id="blog-sekcia">
@@ -39,8 +42,8 @@ export const BlogGrid: React.FC<BlogGridProps> = ({ onOpenInquiry, limit }) => {
               <div>
                 <div className="relative aspect-[16/10] overflow-hidden bg-muted">
                   <img
-                    src={article.coverImage}
-                    alt={article.title}
+                    src={article.coverImage || article.heroImage}
+                    alt={article.altText || article.title}
                     loading="lazy"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
@@ -59,7 +62,7 @@ export const BlogGrid: React.FC<BlogGridProps> = ({ onOpenInquiry, limit }) => {
                     </span>
                     <span className="flex items-center gap-1.5 font-medium">
                       <Clock className="w-3.5 h-3.5 text-amber-600" />
-                      {article.readingTimeMinutes} min. čítania
+                      {article.readingTimeMinutes || Math.max(3, Math.ceil((article.content?.join(" ").length || 1500) / 800))} min. čítania
                     </span>
                   </div>
 
@@ -69,7 +72,7 @@ export const BlogGrid: React.FC<BlogGridProps> = ({ onOpenInquiry, limit }) => {
                     </Link>
                   </h3>
                   <p className="text-sm text-muted-foreground mt-3 line-clamp-3 leading-relaxed">
-                    {article.summary}
+                    {article.summary || article.excerpt}
                   </p>
                 </div>
               </div>
@@ -82,7 +85,7 @@ export const BlogGrid: React.FC<BlogGridProps> = ({ onOpenInquiry, limit }) => {
                   Čítať celý článok
                   <ArrowRight className="w-4 h-4" />
                 </Link>
-                <span className="text-xs text-muted-foreground">{article.author}</span>
+                <span className="text-xs text-muted-foreground">{article.author || "Chata Skalnička"}</span>
               </div>
             </article>
           ))}

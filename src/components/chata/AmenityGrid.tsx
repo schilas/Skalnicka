@@ -21,7 +21,11 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
-export const AmenityGrid: React.FC = () => {
+export interface AmenityGridProps {
+  categories?: string[];
+}
+
+export const AmenityGrid: React.FC<AmenityGridProps> = ({ categories: propCategories }) => {
   const [activeCategory, setActiveCategory] = useState<AmenityCategory | "all">("all");
 
   const categories: { label: string; value: AmenityCategory | "all"; icon: React.ReactNode }[] = [
